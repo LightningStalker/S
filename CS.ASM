@@ -1,7 +1,7 @@
         name    cs
         title   CS.COM--blank the Screen (CGA version)
 
-;--- assemble: uasm -bin -Fo CS.COM CS.asm
+;--- assemble: uasm -bin -Fo CS.COM CS.ASM
 
     .model tiny
 
@@ -30,3 +30,4 @@ start:
     int dosint              ; no more work
 
     end start
+
