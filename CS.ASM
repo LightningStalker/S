@@ -2,6 +2,8 @@
         title   CS.COM--blank the Screen (CGA version)
 
 ;--- assemble: uasm -bin -Fo CS.COM CS.ASM
+;
+; Project Crew™ 12/6/2024
 
     .model tiny
 
@@ -30,4 +32,3 @@ start:
     int dosint              ; no more work
 
     end start
-

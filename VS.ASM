@@ -2,7 +2,7 @@
         page    55,132
         title   VS.COM--blank the Screen (EGA/VGA version)
 
-;
+; Project Crew™ 12/6/2024
 
         .MODEL tiny             ; Create VS.COM
 
